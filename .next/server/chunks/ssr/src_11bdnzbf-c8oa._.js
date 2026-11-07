@@ -1,0 +1,3 @@
+module.exports=[26224,a=>{"use strict";class b extends RangeError{}a.s(["P",0,b,"Y",0,function(a,c,d){if(![a?.x,a?.y,a?.w,a?.h,c,d].every(Number.isFinite)||c<=0||d<=0||[a.x,a.y,a.w,a.h].some(a=>a<0||a>1))throw new b("The crop area must use valid page percentages.");let e=a.x*c,f=Math.min(e+a.w*c,c),g=d-a.y*d,h=Math.max(g-a.h*d,0);if(f<=e||g<=h)throw new b("The crop area must have a positive width and height.");return{left:e,right:f,top:g,bottom:h}}])},15174,a=>{a.v(b=>Promise.all(["server/chunks/ssr/_1rksgaasqnipb._.js"].map(b=>a.l(b))).then(()=>b(33825)))}];
+
+//# sourceMappingURL=src_11bdnzbf-c8oa._.js.map

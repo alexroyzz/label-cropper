@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1e8blic1djf2d.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+6:I[79520,["$2"],""]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+:HL["/_next/static/chunks/14-wurolmvx8j.css","style"]
+5:"Label Cropper crops Meesho and Flipkart shipping label PDFs in your browser. Please enable JavaScript to use it."
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/14-wurolmvx8j.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1e8blic1djf2d.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","noscript",null,{"children":"Label Cropper crops Meesho and Flipkart shipping label PDFs in your browser. Please enable JavaScript to use it."}],["$","$L6",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-SSNSPQ2QD5","strategy":"afterInteractive"}],["$","$L6",null,{"id":"google-analytics","strategy":"afterInteractive","children":"\n            window.dataLayer = window.dataLayer || [];\n            function gtag(){window.dataLayer.push(arguments);}\n            gtag('js', new Date());\n            gtag('config', 'G-SSNSPQ2QD5');\n          "}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f7f4"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Free Shipping Label Cropper for Meesho & Flipkart"}],["$","meta","1",{"name":"description","content":"Free online shipping label cropper for Meesho & Flipkart sellers. Crop PDF labels for 4x6 thermal printing in your browser. No signup, no upload."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"google-site-verification","content":"qKBAbj2bM6b3xG7dpPjqmFMG7f9DEaRGzN15yvTaWYs"}],["$","meta","4",{"name":"msvalidate.01","content":"006D7B4A68BD0B041FEF06E27D0619CD"}],["$","meta","5",{"property":"og:title","content":"LabelCrop – Free Meesho & Flipkart Label Cropper"}],["$","meta","6",{"property":"og:description","content":"Free online Meesho and Flipkart shipping label cropper. Crop shipping label PDFs into 4x6 thermal printer format."}],["$","meta","7",{"property":"og:site_name","content":"LabelCrop"}],["$","meta","8",{"property":"og:locale","content":"en_IN"}],["$","meta","9",{"property":"og:image","content":"https://croplabelfree.online/og-image.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"LabelCrop Free Meesho and Flipkart Shipping Label Cropper"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"LabelCrop – Free Meesho & Flipkart Label Cropper"}],["$","meta","16",{"name":"twitter:description","content":"Free online Meesho and Flipkart shipping label cropper. Crop shipping label PDFs into 4x6 thermal printer format."}],["$","meta","17",{"name":"twitter:image","content":"https://croplabelfree.online/og-image.jpg"}],"$L15","$L16","$L17","$L18","$L19","$L1a"]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$8"}},"a":"$@1c","u":"$@1d","b":"WZ3b3_KKO995dGTTIS-7o"}
+1e:I[27201,["$2"],"IconMark"]
+f:null
+15:["$","meta","18",{"name":"twitter:image:alt","content":"LabelCrop Free Meesho and Flipkart Shipping Label Cropper"}]
+16:["$","link","19",{"rel":"icon","href":"/favicon-32x32.png","sizes":"32x32","type":"image/png"}]
+17:["$","link","20",{"rel":"icon","href":"/favicon-48x48.png","sizes":"48x48","type":"image/png"}]
+18:["$","link","21",{"rel":"icon","href":"/favicon-192x192.png","sizes":"192x192","type":"image/png"}]
+19:["$","link","22",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}]
+1a:["$","$L1e","23",{}]
+8:300
+1d:true
+8:C
+1c:0
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+10:"$undefined"
