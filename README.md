@@ -4,8 +4,9 @@
 There is no backend, database or API: your PDFs are never uploaded anywhere.
 
 Flow: PDF chosen in the browser -> pdf.js reads the text -> Flipkart/Meesho label detection ->
-pdf-lib crops (original vectors, no resampling) -> generated PDF shown in the browser's native
-PDF viewer -> Download / Print.
+pdf-lib crops (original vectors, no resampling) -> Meesho labels are uniformly scaled to 94%
+and centered with white margins (Flipkart output remains unchanged) -> generated PDF shown in the
+browser's native PDF viewer -> Download / Print.
 
 ## Run
     cd client

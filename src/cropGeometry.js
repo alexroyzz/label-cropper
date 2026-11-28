@@ -20,3 +20,19 @@ export function getManualCropBox(box, width, height) {
   }
   return { left, right, top, bottom };
 }
+
+export function getMeeshoOutputLayout(width, height) {
+  if (!Number.isFinite(width) || !Number.isFinite(height) || width <= 0 || height <= 0) {
+    throw new CropAreaError('The label must have a positive width and height.');
+  }
+
+  const scale = 0.94;
+  const contentWidth = width * scale;
+  const contentHeight = height * scale;
+  return {
+    x: (width - contentWidth) / 2,
+    y: (height - contentHeight) / 2,
+    width: contentWidth,
+    height: contentHeight,
+  };
+}

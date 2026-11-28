@@ -3,6 +3,7 @@ import * as pdfjs from 'pdfjs-dist';
 import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 import { extractSku, findFlipkartBox, findMeeshoBox } from './labelLogic.js';
 import { DEFAULT_PRESETS } from './presets.js';
+import { getMeeshoOutputLayout } from './cropGeometry.js';
 
 pdfjs.GlobalWorkerOptions.workerSrc = workerUrl;
 
@@ -49,12 +50,16 @@ export async function cropLabels(files, box, { sortBySku, autoDetect, platform =
       bottom = Math.max(top - box.h * height, 0);
     }
     const emb = await out.embedPage(page, { left, right, top, bottom });
-    // The output page is exactly the cropped label: same size, no scaling, no margins, no extra text.
-    // embedPage keeps the original vector text/barcodes and the original image streams untouched.
+    // Meesho is inset on the same-size page; Flipkart keeps its original edge-to-edge layout.
+    // embedPage keeps the original vector text/barcodes and image streams untouched.
     const bw = right - left;
     const bh = top - bottom;
     const p = out.addPage([bw, bh]);
-    p.drawPage(emb, { x: 0, y: 0, width: bw, height: bh });
+    if (platform === 'meesho') {
+      p.drawPage(emb, getMeeshoOutputLayout(bw, bh));
+    } else {
+      p.drawPage(emb, { x: 0, y: 0, width: bw, height: bh });
+    }
   }
 
   const picklist = {};
